@@ -1,0 +1,245 @@
+{
+ "kit": "zv10kit1_v1",
+ "kit_build": "00425605a5d51a94ae1e2d1061b7acc5",
+ "based_on": "Arcane Lantern's A7 III open gate test kit (https://github.com/ArcaneLantern/a7iii-open-gate-test)",
+ "files": {
+  ".clinerules/credit.md": {
+   "source": "a7iii-open-gate-test/.clinerules/credit.md",
+   "sha256": "c1c7e2d0fdf5f71000f1abfb18582aa4f59652f48a26d910adeeb42516e79e5d"
+  },
+  ".cursor/rules/credit.mdc": {
+   "source": "a7iii-open-gate-test/.cursor/rules/credit.mdc",
+   "sha256": "6f4958e4253148423475cf2b53a47688aa8ecee2e3a519e38e85f9a03a197e52"
+  },
+  ".gitattributes": {
+   "source": "a7iii-open-gate-test/.gitattributes",
+   "sha256": "2db57b94543b0584daae9acf31d9aea897761f5e11b50482df8badcf105b570a",
+   "first_source": "a7siii-open-gate-test/.gitattributes"
+  },
+  ".github/copilot-instructions.md": {
+   "source": "a7iii-open-gate-test/.github/copilot-instructions.md",
+   "sha256": "c1c7e2d0fdf5f71000f1abfb18582aa4f59652f48a26d910adeeb42516e79e5d"
+  },
+  ".gitignore": {
+   "source": "a7iii-open-gate-test/.gitignore",
+   "sha256": "989e69588fbdf8001f628ae662224da9191f50ba5fdd8f031131b58d0705265a",
+   "first_source": "a7siii-open-gate-test/.gitignore"
+  },
+  ".windsurf/rules/credit.md": {
+   "source": "a7iii-open-gate-test/.windsurf/rules/credit.md",
+   "sha256": "55357938f4fe81596caec31b68a047be2a443eef1ee39ba85ead50e79b43732e"
+  },
+  "AGENTS.md": {
+   "source": "a7iii-open-gate-test/AGENTS.md",
+   "sha256": "87826ed0ef646756a71a364a39ed2b6031bd0ca7b4c1f452eee91413336886f8"
+  },
+  "CLAUDE.md": {
+   "source": "a7iii-open-gate-test/CLAUDE.md",
+   "sha256": "87826ed0ef646756a71a364a39ed2b6031bd0ca7b4c1f452eee91413336886f8"
+  },
+  "GEMINI.md": {
+   "source": "a7iii-open-gate-test/GEMINI.md",
+   "sha256": "0f668a17a50bc34e2871cb2ee68ef36f4a8ec952d0ed96f4695fde9f92e25d9f"
+  },
+  "LICENSE": {
+   "source": "a7iii-open-gate-test/LICENSE",
+   "sha256": "3972dc9744f6499f0f9b2dbf76696f2ae7ad8af9b23dde66d6af86c9dfb36986",
+   "first_source": "a7siii-open-gate-test/LICENSE"
+  },
+  "REUSE.toml": {
+   "source": "a7iii-open-gate-test/REUSE.toml",
+   "sha256": "d47072d5d00a986608b9ba3cc9519c377400f950a2566f79199b4d6fc884b937"
+  },
+  "macos/requirements.txt": {
+   "source": "a7iii-open-gate-test/macos/requirements.txt",
+   "sha256": "67b082e755cc1a8893b354182417f18462d5b0b16c16d0a3a2776c191e0b0758"
+  },
+  "windows/requirements.txt": {
+   "source": "a7iii-open-gate-test/windows/requirements.txt",
+   "sha256": "1f530f82a3b8d87b501ddd143f9b7b74f7891dbef0358c3290f03c4a25ee0094",
+   "first_source": "a7siii-open-gate-test/windows/requirements.txt"
+  },
+  "windows/tools/camera_tests/CT1_usb_first_contact/ct1_common.py": {
+   "source": "a7iii-open-gate-test/windows/tools/camera_tests/CT1_usb_first_contact/ct1_common.py",
+   "sha256": "ca3c01bdd9d1992bfe8af2610bdf387face4fd5460ccd1c68fcc52441a4e53f6",
+   "first_source": "a7siii-open-gate-test/windows/tools/camera_tests/CT1_usb_first_contact/ct1_common.py"
+  },
+  "windows/tools/camera_tests/CT1_usb_first_contact/ct1_compare.py": {
+   "source": "a7iii-open-gate-test/windows/tools/camera_tests/CT1_usb_first_contact/ct1_compare.py",
+   "sha256": "78a23fbc9111e706cf781f458bede28dd0c868571ed4b8b2eca47575e365e1a3",
+   "first_source": "a7siii-open-gate-test/windows/tools/camera_tests/CT1_usb_first_contact/ct1_compare.py"
+  },
+  "windows/tools/camera_tests/CT1_usb_first_contact/ct1_predict.py": {
+   "source": "a7iii-open-gate-test/windows/tools/camera_tests/CT1_usb_first_contact/ct1_predict.py",
+   "sha256": "9ac8dc719d3360fe52e811c57cb26ae41fcc048bc465a2377ac9464e17473138",
+   "first_source": "a7siii-open-gate-test/windows/tools/camera_tests/CT1_usb_first_contact/ct1_predict.py"
+  },
+  "windows/tools/camera_tests/CT1_usb_first_contact/ct1_sim.py": {
+   "source": "a7iii-open-gate-test/windows/tools/camera_tests/CT1_usb_first_contact/ct1_sim.py",
+   "sha256": "09f34bab50dc53a3a8862a231bcdf8b52ea621cf375478f3f2b03eaeb8b43ddf",
+   "first_source": "a7siii-open-gate-test/windows/tools/camera_tests/CT1_usb_first_contact/ct1_sim.py"
+  },
+  "windows/tools/camera_tests/CT1_usb_first_contact/ct1_stage2_service.py": {
+   "source": "a7iii-open-gate-test/windows/tools/camera_tests/CT1_usb_first_contact/ct1_stage2_service.py",
+   "sha256": "7093029b9a45636fa3c6809e4052e14029bdeef01ccf508ade3df8082f745625",
+   "first_source": "a7siii-open-gate-test/windows/tools/camera_tests/CT1_usb_first_contact/ct1_stage2_service.py"
+  },
+  "windows/tools/third_party/sony-pmca-re/LICENSE.txt": {
+   "source": "a7iii-open-gate-test/windows/tools/third_party/sony-pmca-re/LICENSE.txt",
+   "sha256": "f40fa84ebd3c1329fc6f4b75c11af9df6b19ae9a0485a02e85a5eeb476fcd94e",
+   "first_source": "a7siii-open-gate-test/windows/tools/third_party/sony-pmca-re/LICENSE.txt"
+  },
+  "windows/tools/third_party/sony-pmca-re/PINNED.json": {
+   "source": "a7iii-open-gate-test/windows/tools/third_party/sony-pmca-re/PINNED.json",
+   "sha256": "50a829c8faf3a1846bec8d766efb1c318c2e4b41c0e5ffd18d43e6302e1ca665",
+   "first_source": "a7siii-open-gate-test/windows/tools/third_party/sony-pmca-re/PINNED.json"
+  },
+  "windows/tools/third_party/sony-pmca-re/pmca/__init__.py": {
+   "source": "a7iii-open-gate-test/windows/tools/third_party/sony-pmca-re/pmca/__init__.py",
+   "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+   "first_source": "a7siii-open-gate-test/windows/tools/third_party/sony-pmca-re/pmca/__init__.py"
+  },
+  "windows/tools/third_party/sony-pmca-re/pmca/usb/__init__.py": {
+   "source": "a7iii-open-gate-test/windows/tools/third_party/sony-pmca-re/pmca/usb/__init__.py",
+   "sha256": "f4c856b505a6c62bf841bb6f662990ba1ea12b46e7984430463bea4dca60eae6",
+   "first_source": "a7siii-open-gate-test/windows/tools/third_party/sony-pmca-re/pmca/usb/__init__.py"
+  },
+  "windows/tools/third_party/sony-pmca-re/pmca/usb/constants.py": {
+   "source": "a7iii-open-gate-test/windows/tools/third_party/sony-pmca-re/pmca/usb/constants.py",
+   "sha256": "345f0184fe0127b61cd8ef6f861c513e43468b6f8f926304eda960450870a912",
+   "first_source": "a7siii-open-gate-test/windows/tools/third_party/sony-pmca-re/pmca/usb/constants.py"
+  },
+  "windows/tools/third_party/sony-pmca-re/pmca/usb/crypto.py": {
+   "source": "a7iii-open-gate-test/windows/tools/third_party/sony-pmca-re/pmca/usb/crypto.py",
+   "sha256": "4cae5195d85d20142f674c7073c7c5ae34c10b39fb834a6851f0b77fc55236b5",
+   "first_source": "a7siii-open-gate-test/windows/tools/third_party/sony-pmca-re/pmca/usb/crypto.py"
+  },
+  "windows/tools/third_party/sony-pmca-re/pmca/usb/driver/__init__.py": {
+   "source": "a7iii-open-gate-test/windows/tools/third_party/sony-pmca-re/pmca/usb/driver/__init__.py",
+   "sha256": "bd855bc35a812e56e2ce9810390e75d5444890a47825d11ae6a51090b97bdbec",
+   "first_source": "a7siii-open-gate-test/windows/tools/third_party/sony-pmca-re/pmca/usb/driver/__init__.py"
+  },
+  "windows/tools/third_party/sony-pmca-re/pmca/usb/driver/generic/__init__.py": {
+   "source": "a7iii-open-gate-test/windows/tools/third_party/sony-pmca-re/pmca/usb/driver/generic/__init__.py",
+   "sha256": "4a521b34a320e2dc062977e81811b5f277faf87f5f4a928532ecc370a1ba167a",
+   "first_source": "a7siii-open-gate-test/windows/tools/third_party/sony-pmca-re/pmca/usb/driver/generic/__init__.py"
+  },
+  "windows/tools/third_party/sony-pmca-re/pmca/usb/driver/generic/libusb.py": {
+   "source": "a7iii-open-gate-test/windows/tools/third_party/sony-pmca-re/pmca/usb/driver/generic/libusb.py",
+   "sha256": "ed9dc95d5ae76e579f74e44d3ee29c77f822a890a21dfff4533dd47545a88ea3",
+   "first_source": "a7siii-open-gate-test/windows/tools/third_party/sony-pmca-re/pmca/usb/driver/generic/libusb.py"
+  },
+  "windows/tools/third_party/sony-pmca-re/pmca/usb/driver/generic/qemu.py": {
+   "source": "a7iii-open-gate-test/windows/tools/third_party/sony-pmca-re/pmca/usb/driver/generic/qemu.py",
+   "sha256": "d92c06961e3548877004f2394787beecf454bb1efabe1f8c465b3075a19c9ed6",
+   "first_source": "a7siii-open-gate-test/windows/tools/third_party/sony-pmca-re/pmca/usb/driver/generic/qemu.py"
+  },
+  "windows/tools/third_party/sony-pmca-re/pmca/usb/driver/osx.py": {
+   "source": "a7iii-open-gate-test/windows/tools/third_party/sony-pmca-re/pmca/usb/driver/osx.py",
+   "sha256": "d970eb9ab76f0af64078d068376f06f6fc5d95be9391330dab347acd0966a5c2",
+   "first_source": "a7siii-open-gate-test/windows/tools/third_party/sony-pmca-re/pmca/usb/driver/osx.py"
+  },
+  "windows/tools/third_party/sony-pmca-re/pmca/usb/driver/windows/__init__.py": {
+   "source": "a7iii-open-gate-test/windows/tools/third_party/sony-pmca-re/pmca/usb/driver/windows/__init__.py",
+   "sha256": "6b1a46f814c2c8ede7d79217781e6a1c25ac311191038ff4ef4bc21cf1ca43c7",
+   "first_source": "a7siii-open-gate-test/windows/tools/third_party/sony-pmca-re/pmca/usb/driver/windows/__init__.py"
+  },
+  "windows/tools/third_party/sony-pmca-re/pmca/usb/driver/windows/driverless.py": {
+   "source": "a7iii-open-gate-test/windows/tools/third_party/sony-pmca-re/pmca/usb/driver/windows/driverless.py",
+   "sha256": "5021554f430019bb2073fd7c335fc25f46c4b67031839373a1c7e49cc92ffdfc",
+   "first_source": "a7siii-open-gate-test/windows/tools/third_party/sony-pmca-re/pmca/usb/driver/windows/driverless.py"
+  },
+  "windows/tools/third_party/sony-pmca-re/pmca/usb/driver/windows/msc.py": {
+   "source": "a7iii-open-gate-test/windows/tools/third_party/sony-pmca-re/pmca/usb/driver/windows/msc.py",
+   "sha256": "5d4f114eff7fd87d8017f001a15dffb136414f0ee29493be66cc6ce134735b98",
+   "first_source": "a7siii-open-gate-test/windows/tools/third_party/sony-pmca-re/pmca/usb/driver/windows/msc.py"
+  },
+  "windows/tools/third_party/sony-pmca-re/pmca/usb/driver/windows/setupapi.py": {
+   "source": "a7iii-open-gate-test/windows/tools/third_party/sony-pmca-re/pmca/usb/driver/windows/setupapi.py",
+   "sha256": "553e0a9694cdaff6fa3e94ee82931e1ecf32bc39c7fb6e469619e293bff906e4",
+   "first_source": "a7siii-open-gate-test/windows/tools/third_party/sony-pmca-re/pmca/usb/driver/windows/setupapi.py"
+  },
+  "windows/tools/third_party/sony-pmca-re/pmca/usb/driver/windows/wpd.py": {
+   "source": "a7iii-open-gate-test/windows/tools/third_party/sony-pmca-re/pmca/usb/driver/windows/wpd.py",
+   "sha256": "c94aaf7aed158729581c2365052ab15d1c5855ce815ad1955a22e0dce36ee801",
+   "first_source": "a7siii-open-gate-test/windows/tools/third_party/sony-pmca-re/pmca/usb/driver/windows/wpd.py"
+  },
+  "windows/tools/third_party/sony-pmca-re/pmca/usb/sony.py": {
+   "source": "a7iii-open-gate-test/windows/tools/third_party/sony-pmca-re/pmca/usb/sony.py",
+   "sha256": "4ac3abcd796f5ca6bcf18179065bddef1cc0e2d7201fc6a458fc6c53bdaf541c",
+   "first_source": "a7siii-open-gate-test/windows/tools/third_party/sony-pmca-re/pmca/usb/sony.py"
+  },
+  "windows/tools/third_party/sony-pmca-re/pmca/util/__init__.py": {
+   "source": "a7iii-open-gate-test/windows/tools/third_party/sony-pmca-re/pmca/util/__init__.py",
+   "sha256": "26b5d9bfb2155197edb949ec25f39fc62a87c6318f6a0057ad159331480ca493",
+   "first_source": "a7siii-open-gate-test/windows/tools/third_party/sony-pmca-re/pmca/util/__init__.py"
+  },
+  "windows/tools/third_party/sony-pmca-re/pmca/util/http.py": {
+   "source": "a7iii-open-gate-test/windows/tools/third_party/sony-pmca-re/pmca/util/http.py",
+   "sha256": "e4a2ea7f6b2aba30213f9b80292a65c99a0c9558a48a86923a60d9bfea7bc6da",
+   "first_source": "a7siii-open-gate-test/windows/tools/third_party/sony-pmca-re/pmca/util/http.py"
+  },
+  "windows/tools/camera_tests/ZV1_open_gate/zvog.py": {
+   "source": "a7iii-open-gate-test/windows/tools/camera_tests/K2_open_gate/m3og.py",
+   "sha256": "f9c3b4e4743f76a064e75dc1f897f11f95d5538c62abcb97489289d9d8114170",
+   "note": "ported to the ZV-E10 2.03; changes marked in the file header"
+  },
+  "windows/tools/camera_tests/ZV1_open_gate/helper/zvog.c": {
+   "source": "a7iii-open-gate-test/windows/tools/camera_tests/K2_open_gate/helper/m3og.c",
+   "sha256": "fe781419a2973c0eb05c20d2d59d1cd96ea574d5acacb322faeebd40851f8612",
+   "note": "ported to the ZV-E10 2.03; changes marked in the file header"
+  },
+  "windows/tools/camera_tests/ZV1_open_gate/helper/build_zvog.sh": {
+   "source": "a7iii-open-gate-test/windows/tools/camera_tests/K2_open_gate/helper/build_m3og.sh",
+   "sha256": "8185df604500975060e4d68de83fec96fe90bb8e508e6f8b80b73c1ed8329d41",
+   "note": "ported to the ZV-E10 2.03; changes marked in the file header"
+  },
+  "windows/tools/camera_tests/ZV1_open_gate/helper/emu_zvog.py": {
+   "source": "a7iii-open-gate-test/windows/tools/camera_tests/K2_open_gate/helper/emu_m3og.py",
+   "sha256": "32b86fe6d64bc3d119672e72bf17298043d1140b8de7a65baed828c329b0a938",
+   "note": "ported to the ZV-E10 2.03; changes marked in the file header"
+  },
+  "macos/run.sh": {
+   "source": "a7iii-open-gate-test/macos/run.sh (slicey64)",
+   "sha256": "b5514c032c443d86d3ece42d0c1d221f3b4c88f1caeb5c5977b602d3df29765f",
+   "note": "ported to the ZV-E10 2.03; changes marked in the file header"
+  },
+  "NOTICE": {
+   "source": "a7iii-open-gate-test/NOTICE",
+   "sha256": "8a013f4ef4aff4136d76f6dc783ed3e90727283c039a4c7e33d42dd44293bb73",
+   "note": "ported to the ZV-E10 2.03; changes marked in the file header"
+  },
+  "windows/tools/camera_tests/ZV1_open_gate/helper/zvog_design.h": {
+   "source": "generated by bionz_x_map/build/zve10_og_design.py --kit",
+   "sha256": "c285f40e7c9f6e2772c432512d2d1066d1000010155ac50fbe1996bc03fdb582"
+  },
+  "windows/tools/camera_tests/ZV1_open_gate/helper/og_zve10_v1.json": {
+   "source": "generated by bionz_x_map/build/zve10_og_design.py (copy of designs/og_zve10_v1.json)",
+   "sha256": "11cca1818c9ca5341fd39e71c1fb4d4319457eefc6f6bb632cf4a7f8a4bab4b1"
+  },
+  "windows/tools/camera_tests/ZV1_open_gate/helper/libJit_zvog_dump.so": {
+   "source": "built by helper/build_zvog.sh from zvog.c + zvog_design.h",
+   "sha256": "2a20f7ae07baa584bebb7affc9c90c573dd43e95d754ec426c16cc9a0a0521a1"
+  },
+  "windows/tools/camera_tests/ZV1_open_gate/helper/libJit_zvog_test1.so": {
+   "source": "built by helper/build_zvog.sh from zvog.c + zvog_design.h",
+   "sha256": "f1b7577d2704f52382b339b915c73f4d425cacbcc6d2ccb2ce637cbf3c647622"
+  },
+  "windows/tools/camera_tests/ZV1_open_gate/helper/libJit_zvog_test2.so": {
+   "source": "built by helper/build_zvog.sh from zvog.c + zvog_design.h",
+   "sha256": "81a372da97c6384c6d52559bc1a57c61a07c980ade05f6e993384c3643551890"
+  },
+  "windows/tools/camera_tests/ZV1_open_gate/helper/libJit_zvog_test3.so": {
+   "source": "built by helper/build_zvog.sh from zvog.c + zvog_design.h",
+   "sha256": "8bb57ca3fbebaa068a280345f9cba7371f83b47366d14b5f99eee9f6d986844a"
+  },
+  "windows/tools/camera_tests/ZV1_open_gate/helper/libJit_zvog_test4.so": {
+   "source": "built by helper/build_zvog.sh from zvog.c + zvog_design.h",
+   "sha256": "d0c86728e4cfc896094a9acd62cef9e48279baafe22a5aa7816ee662d65a22bc"
+  },
+  "windows/tools/camera_tests/ZV1_open_gate/helper/libJit_zvog_putback.so": {
+   "source": "built by helper/build_zvog.sh from zvog.c + zvog_design.h",
+   "sha256": "99fe282cbdf6e5fb0a899b41de549d8892e07a06bd61ffe7d603831b9b41ab64"
+  }
+ }
+}

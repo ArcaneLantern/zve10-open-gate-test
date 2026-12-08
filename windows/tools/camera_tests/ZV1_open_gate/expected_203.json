@@ -1,0 +1,16 @@
+{
+ "build": "ZV-E10 2.03 (bionz_x_map build zve10_203)",
+ "note": "DeviceInfo.xml is the same file on the A7 III 4.04: it proves the service route, not the model. The helper's identity check (av-cam header + three code ranges) proves the model and firmware.",
+ "files": {
+  "/usr/share/pmbp/DeviceInfo.xml": {
+   "bytes": 517,
+   "sha256": "e44713178fad970870ead845c93abdfcf150c418de11b306da91f2d09d67c1b7",
+   "from_update": "0700_part_image/dev/nflasha15/share/pmbp/DeviceInfo.xml"
+  },
+  "/usr/lib/libJiritsu.so": {
+   "bytes": 175092,
+   "sha256": "f83670ac04d8b8b0836f2cd1c7df349d54ed1d1d8c3a0d1757b29fe634b89115",
+   "from_update": "0700_part_image/dev/nflasha15/lib/libJiritsu.so"
+  }
+ }
+}

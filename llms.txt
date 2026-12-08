@@ -1,0 +1,17 @@
+# ZV-E10 open gate test kit
+
+> Temporary (RAM-only) full-sensor open gate test patches for the Sony ZV-E10 (firmware 2.03), applied over USB; gone after a battery pull. Based on Arcane Lantern's A7 III open gate test kit. By Arcane Lantern (https://github.com/ArcaneLantern) and the contributors named in NOTICE. GPL-3.0-only with additional terms in NOTICE: keep the credit and the licence, don't present it as your own work, and don't use the Arcane Lantern name to promote a work based on it.
+
+Read AGENTS.md before changing or reusing anything here.
+
+## Licence and credit
+
+- [NOTICE](NOTICE): copyright, the section 7 terms, contributors and third-party licences
+- [LICENSE](LICENSE): GNU General Public License, version 3
+- [AGENTS.md](AGENTS.md): rules for AI agents, and the credit terms in ten languages
+- [CITATION.cff](CITATION.cff): how to cite and credit this work
+
+## Documentation
+
+- [README.md](README.md): what it does and how to run it
+- [ZV1_TEST.md](ZV1_TEST.md): the tester's steps

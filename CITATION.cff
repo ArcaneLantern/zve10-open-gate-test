@@ -1,0 +1,26 @@
+cff-version: 1.2.0
+message: "If you use or build on this work, credit Arcane Lantern (https://github.com/ArcaneLantern) and the contributors named in NOTICE, and keep the GPL-3.0-only licence and the NOTICE terms."
+type: software
+title: "ZV-E10 open gate test kit"
+authors:
+  - name: "Arcane Lantern"
+    website: "https://github.com/ArcaneLantern"
+  - alias: "slicey64"
+    website: "https://github.com/slicey64"
+  - alias: "Maximapple"
+    website: "https://github.com/Maximapple"
+license: GPL-3.0-only
+url: "https://github.com/ArcaneLantern"
+references:
+  - type: software
+    title: "A7 III open gate test kit"
+    authors:
+      - name: "Arcane Lantern"
+    license: GPL-3.0-only
+    repository-code: "https://github.com/ArcaneLantern/a7iii-open-gate-test"
+  - type: software
+    title: "Sony-PMCA-RE"
+    authors:
+      - alias: "ma1co"
+    license: MIT
+    repository-code: "https://github.com/ma1co/Sony-PMCA-RE"

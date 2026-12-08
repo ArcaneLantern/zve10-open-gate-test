@@ -1,0 +1,48 @@
+{
+ "kit": "zv10kit1_v1",
+ "camera": "ZV-E10, firmware 2.03",
+ "written": "2026-12-09, before any contact with a ZV-E10 by any of this project's kits",
+ "basis": "bionz_x_map BX-F016..F023 and BX-N002 (static analysis of the 2.03 update's av-cam.bin and libJiritsu.so; the sensor driver's runtime table built in emulation; the front end's and the camera core's set-up emulated register by register with each test's bytes); A7 III kit runs on the same CXD90045 platform (a7m3_map M3-F011, F032, F038, F040)",
+ "predictions": [
+  {
+   "id": "Z1",
+   "claim": "Service mode, the login and Jiritsu MOUNT work as on the A7 III, the DeviceInfo.xml known answer matches, and SET_FILE2 of /tmp/jiritsu/libJit.so loads the library (the result file exists afterwards). Medium-high: the ZV-E10 2.03 libJiritsu.so has the same commands and the same dlopen path (BX-F016), but nothing has been run on a ZV-E10.",
+   "source": "BX-F016; M3-F011, M3-F032"
+  },
+  {
+   "id": "Z2",
+   "claim": "On a stock camera after a battery pull the dump says VERDICT READY (stock): the LIRO header at phys 0x035C6000 and the three code ranges (dfe_imager_code, sync_code, ccore_code) are SAME as the 2.03 file, all 18 blocks read STOCK, and the runtime rt_t14 rows 16 and 17 equal the emulated ones (drive 31 / 137, pair 862 / 1740 and 827 / 1740). Medium-high: the image layout is the A7 III's, the rows come from the drivers' own code run in emulation.",
+   "source": "BX-F017, BX-F018, BX-F022"
+  },
+  {
+   "id": "Z3",
+   "claim": "test1 answers DONE and READY (test 1 applied). In 4K 24p (or 25p) movie the picture looks like stock: the sensor reads the same 3396 rows from row 342 with an 8 % shorter line (H 791 / 758, V 1896). Medium-low: the shortest stock all-row line is not far off, but the sensor's own limit is not known; a restart, a frozen picture or stripes are possible and are themselves the answer.",
+   "source": "BX-F019, BX-F020"
+  },
+  {
+   "id": "Z4",
+   "claim": "test2 (over test 1) answers DONE and READY (test 2 applied). If test 1 gave a stock picture, the clip shows 312 more sensor rows (186 + 3708, 9 % more height) squeezed into 3840x2160: round things look 1.092 times wider. Low-medium: every stage after the sensor was emulated, the sensor's row window itself was not.",
+   "source": "BX-F019, BX-F021, BX-F022"
+  },
+  {
+   "id": "Z5",
+   "claim": "test3 answers DONE and READY (test 3 applied) and, like test 1, the picture looks like stock (H 730 / 701, V 2052, a 15 % shorter line). Low: this is about 12 % below the shortest stock all-row line; a restart is the more likely outcome.",
+   "source": "BX-F020"
+  },
+  {
+   "id": "Z6",
+   "claim": "test4 (over test 3) shows the whole 3:2 sensor height (rows 30..4049, 4020 rows, active 4000) squeezed 1.185. Low: it needs test 3 to work first.",
+   "source": "BX-F019..F022"
+  },
+  {
+   "id": "Z7",
+   "claim": "4K 30p, HD and stills are unchanged by every test: the design writes only slots 16 and 17 and their own lists; the list that follows the 4K SgcTable at +0xC8 belongs to the next table (slot 8, drive 0x0a) and is not written.",
+   "source": "BX-F021, BX-F023"
+  },
+  {
+   "id": "Z8",
+   "claim": "putback answers DONE and READY (stock); a battery pull also restores 2.03. The power switch alone may NOT reset RAM (on this family it is a suspend).",
+   "source": "M3 kit runs; A7S-F15/F16"
+  }
+ ]
+}

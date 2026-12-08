@@ -1,0 +1,22 @@
+# Machine-readable licence and copyright for every path (REUSE specification 3.2).
+# Licence texts: LICENSE (GPL-3.0-only, with the section 7 terms in NOTICE); windows/tools/third_party/sony-pmca-re/LICENSE.txt (MIT).
+# A file's own SPDX header, where it has one, is the closest information and wins.
+version = 1
+
+[[annotations]]
+path = "**"
+precedence = "closest"
+SPDX-FileCopyrightText = "2026 Arcane Lantern <https://github.com/ArcaneLantern>"
+SPDX-License-Identifier = "GPL-3.0-only"
+
+[[annotations]]
+path = "macos/**"
+precedence = "closest"
+SPDX-FileCopyrightText = ["2026 Arcane Lantern <https://github.com/ArcaneLantern>", "2026 slicey64 <https://github.com/slicey64>"]
+SPDX-License-Identifier = "GPL-3.0-only"
+
+[[annotations]]
+path = "windows/tools/third_party/sony-pmca-re/**"
+precedence = "override"
+SPDX-FileCopyrightText = "2015 ma1co"
+SPDX-License-Identifier = "MIT"
